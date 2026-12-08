@@ -1,0 +1,32 @@
+# 虚拟机与镜像
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.vmx
+*.vmxf
+*.vmsd
+*.vmsn
+*.iso
+
+# 抓包与录屏（放 workplace/logs，用 evidence/links.md 指向）
+*.pcap
+*.pcapng
+*.cap
+*.mp4
+*.mkv
+*.mov
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# 临时
+tmp/
+scratch/
+*.log.raw
